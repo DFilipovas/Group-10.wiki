@@ -1,14 +1,14 @@
 (3.A. Core Items):
-1. Fairness Beyond the Algorithm:
+Fairness Beyond the Algorithm:
 We commit to AI fairness not just in mathematical terms (like balanced win rates or matchmaking accuracy), but in its social implications. This means considering how our systems impact marginalized communities, and proactively designing features that reduce bias, exclusion, and systemic inequity in gameplay, moderation, and matchmaking.
 
-2. Social Impact:
+Social Impact:
 Havoc Games strives to make a positive social impact by serving and investing in the communities they are part of.
 
-3. Competitive Integrity:
+Competitive Integrity:
 Havoc Games prioritizes fair play and takes steps to address issues like cheating, hacking, and match-fixing, including updates to their Esports Global Code of Conduct. 
 
-4. Diverse and Inclusive Environment:
+Diverse and Inclusive Environment:
 Havoc Games is committed to diversity and inclusion, both within the company and in its games, including initiatives to celebrate LGBTQIA+ identities.
 
 
